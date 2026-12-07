@@ -36,11 +36,22 @@ public class Table {
 	}
 	
 	public Attendee[] makeTable() {
+		int[] indices = new int[100];
+		boolean[] takenIndices = new boolean[100];
+		Attendee[] table = new Attendee[seatsPerTable];
+		for (int a = 0; a < 100; a++) {
+			indices[a] = a;
+		}
+		for (int b = 0; b < seatsPerTable; b++) {
+			int draw = (int) Math.random()*100;
+		}
 		//math . random to find an index, somehow make no duplicate such as changing a number in an array to 0 and then use if statement to check if its a non-zero number
-		Attendee one = new Attendee("hi", 2);
-		Attendee two = new Attendee("hello",3);
-		Attendee[] test = {one, two};
-		return test;
+		//Attendee one = new Attendee("hi", 2);
+		//Attendee two = new Attendee("hello",3);
+		//Attendee[] test = {one, two};
+		//return test;
+		//btw 0 and 99 
+		return table;
 	}
 }
 
