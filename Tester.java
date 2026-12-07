@@ -10,7 +10,7 @@ public class Tester {
 		File names = new File("names.csv");
 		ReadFile r1 = new ReadFile();
 		Attendee[] preReg = r1.readFile(names);
-		AttendeesTotal allAttendees = new AttendeesTotal(preReg);
+		AttendeesTotal allAttendeesi = new AttendeesTotal(preReg);
 	
 	}
 }

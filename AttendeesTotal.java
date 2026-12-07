@@ -24,11 +24,11 @@ public class AttendeesTotal {
 	public void addAttendees() {
 		Scanner scan = new Scanner(System.in);
 		for (int j = 0; j < 10; j++) {
-			System.out.print("Enter first name:");
+			System.out.print("Enter first name " + (int)(j+1) + ": ");
 			String firstName = scan.nextLine();
-			System.out.print("Enter last name:");
+			System.out.print("Enter last name "  + (int)(j+1) + ": ");
 			String lastName = scan.nextLine();
-			System.out.print("Enter company ID:");
+			System.out.print("Enter company ID "  + (int)(j+1) + ": ");
 			int coID = scan.nextInt();
 			scan.nextLine(); //buffer
 			
